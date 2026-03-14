@@ -1,0 +1,138 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Heritage Chronograph",
+      "price": 45000,
+      "category": "Mens Watch",
+      "images": [
+        "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&q=80&w=800"
+      ],
+      "videos": [],
+      "description": "A timeless timepiece featuring a precision Swiss movement and genuine leather strap.",
+      "deliveryKerala": 100,
+      "deliveryOutside": 250,
+      "deliveryKeralaEnabled": true,
+      "deliveryOutsideEnabled": true,
+      "inOffer": true,
+      "offerPrice": 38000,
+      "accessories": [
+        {
+          "name": "Premium Wood Box",
+          "price": 1500
+        },
+        {
+          "name": "2 Year Extended Warranty",
+          "price": 3500
+        }
+      ],
+      "optionGroups": [
+        {
+          "name": "Strap",
+          "options": [
+            {
+              "label": "Brown Leather",
+              "image": null
+            },
+            {
+              "label": "Black Leather",
+              "image": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "name": "Ocean Diver Pro",
+      "price": 58000,
+      "category": "Mens Watch",
+      "images": [
+        "https://images.unsplash.com/photo-1614164185128-e4ec99c436d7?auto=format&fit=crop&q=80&w=800"
+      ],
+      "videos": [],
+      "description": "Professional grade diving watch with 300m water resistance and sapphire crystal.",
+      "deliveryKerala": 150,
+      "deliveryOutside": 350,
+      "deliveryKeralaEnabled": true,
+      "deliveryOutsideEnabled": true,
+      "inOffer": false,
+      "offerPrice": 0,
+      "accessories": [
+        {
+          "name": "Steel Mesh Bracelet",
+          "price": 4500
+        }
+      ],
+      "optionGroups": []
+    },
+    {
+      "id": "3",
+      "name": "Rose Gold Petite",
+      "price": 32000,
+      "category": "Ladies Watch",
+      "images": [
+        "https://images.unsplash.com/photo-1508685096489-7aac291ba597?auto=format&fit=crop&q=80&w=800"
+      ],
+      "videos": [],
+      "description": "Elegant rose gold finish with a minimalist white dial.",
+      "deliveryKerala": 80,
+      "deliveryOutside": 200,
+      "deliveryKeralaEnabled": true,
+      "deliveryOutsideEnabled": false,
+      "inOffer": true,
+      "offerPrice": 28500,
+      "accessories": [
+        {
+          "name": "Velvet Travel Pouch",
+          "price": 500
+        }
+      ],
+      "optionGroups": []
+    },
+    {
+      "id": "6",
+      "name": "Silk Minimalist Blouse",
+      "price": 9600,
+      "category": "Clothings",
+      "images": [
+        "https://images.unsplash.com/photo-1598522325815-46b6279930ee?auto=format&fit=crop&q=80&w=800"
+      ],
+      "videos": [],
+      "description": "Crafted from 100% pure silk, this blouse offers a fluid drape.",
+      "deliveryKerala": 50,
+      "deliveryOutside": 150,
+      "deliveryKeralaEnabled": false,
+      "deliveryOutsideEnabled": true,
+      "inOffer": false,
+      "offerPrice": 0,
+      "accessories": [
+        {
+          "name": "Eco-Friendly Gift Wrap",
+          "price": 200
+        }
+      ],
+      "optionGroups": [
+        {
+          "name": "Color",
+          "options": [
+            {
+              "label": "Ivory White",
+              "image": "https://images.unsplash.com/photo-1598522325815-46b6279930ee?auto=format&fit=crop&q=80&w=800"
+            },
+            {
+              "label": "Onyx Black",
+              "image": "https://images.unsplash.com/photo-1588117260148-b47818741c74?auto=format&fit=crop&q=80&w=800"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "orders": [],
+  "campaign": {
+    "active": true,
+    "name": "Exclusive Festive Sale",
+    "theme": "default"
+  }
+}
